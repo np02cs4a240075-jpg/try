@@ -1,0 +1,28 @@
+{
+  "movies": [
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "4",
+      "title": "Yubi The Great",
+      "genre": "Action",
+      "year": 2004
+    },
+    {
+      "id": "5",
+      "title": "ABCDEGY",
+      "year": 4005,
+      "genre": "Comedy"
+    },
+    {
+      "id": "6",
+      "title": "SZA",
+      "genre": "comedy",
+      "year": 3003
+    }
+  ]
+}
